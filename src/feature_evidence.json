@@ -1,0 +1,77 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-homepage-landingpage-so-the-first-page-displays-only-the-uploaded-image-with-no-additional-sections-about-shapes-variety-brands-whychooseus-testimonials-visitstore-and-no-footer",
+      "featureTitle": "Update the homepage (LandingPage) so the first page displays ONLY the uploaded image, with no additional sections (About/Shapes/Variety/Brands/WhyChooseUs/Testimonials/VisitStore) and no footer.",
+      "files": [
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-modify-the-current-hero-implementation-so-it-renders-only-one-full-screen-image-using-assets-generated-hero-photo-1-dim-900x1200-webp-and-remove-the-hero-headline-paragraph-cta-button-decorative-gradients-and-the-second-image-block",
+      "featureTitle": "Modify the current hero implementation so it renders only one full-screen image using /assets/generated/hero-photo-1.dim_900x1200.webp, and remove the hero headline/paragraph/CTA button, decorative gradients, and the second image block.",
+      "files": [
+        "frontend/src/components/sections/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-hide-the-floating-whatsapp-button-so-the-first-page-contains-only-the-image",
+      "featureTitle": "Remove/hide the floating WhatsApp button so the first page contains only the image.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-all-user-facing-text-related-to-the-image-e-g-alt-text-aria-labels-remains-in-english-and-does-not-identify-or-name-the-person-in-the-uploaded-photo",
+      "featureTitle": "Ensure all user-facing text related to the image (e.g., alt text/aria labels) remains in English and does not identify or name the person in the uploaded photo.",
+      "files": [
+        "frontend/src/components/sections/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "kind": "build_request",
+  "title": "Homepage shows only the uploaded photo (no other sections)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Update the homepage (LandingPage) so the first page displays ONLY the uploaded image, with no additional sections (About/Shapes/Variety/Brands/WhyChooseUs/Testimonials/VisitStore) and no footer.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "On first Page..\nOnly this pic"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visiting the app root route renders a page consisting only of a single image element (or single full-screen image container).",
+        "No other homepage sections or the footer are rendered in the DOM."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Modify the current hero implementation so it renders only one full-screen image using /assets/generated/hero-photo-1.dim_900x1200.webp, and remove the hero headline/paragraph/CTA button, decorative gradients, and the second image block.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "On first Page..\nOnly this pic"
+        ]
+      },
+      "acceptanceCriteria": [
+        "HeroSection no longer renders any text, buttons, icons, or the second photo.",
+        "The remaining image is displayed prominently (full-screen or best-fit) without showing a broken-image state."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Remove/hide the floating WhatsApp button so the first page contains only the image.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Only this pic"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The FloatingWhatsAppButton is not visible and not rendered on the homepage."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Ensure all user-facing text related to the image (e.g., alt text/aria labels) remains in English and does not identify or name the person in the uploaded photo.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Only this pic"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The image alt text is in English and is generic (does not include a real person’s name)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (read-only).",
+    "Do not edit frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, or frontend/src/main.tsx (immutable paths).",
+    "Backend must remain single-actor; no backend changes are required for this request."
+  ],
+  "nonGoals": [
+    "Adding upload functionality or image management UI.",
+    "Adding additional pages, sections, or navigation.",
+    "Implementing Internet Identity changes or any backend persistence for images."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": [
+      "Optimize/crop the uploaded photo for hero usage (Screenshot_2026-02-16-10-09-11-82_92460851df6f172a4592fca41cc2d2e6.jpg > hero-photo-1.dim_900x1200.webp)"
+    ]
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

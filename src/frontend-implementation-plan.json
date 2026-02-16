@@ -1,0 +1,70 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Homepage renders only a single full-screen hero image",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Make the LandingPage render only the hero image with no other sections and no footer.",
+      "acceptanceCriteria": [
+        "Visiting the app root route renders a page consisting only of a single image element (or single full-screen image container).",
+        "No other homepage sections or the footer are rendered in the DOM."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Remove all non-hero section imports/usages (About/Shapes/Variety/Brands/WhyChooseUs/Testimonials/VisitStore) and remove Footer rendering so the page renders only HeroSection (no extra sections)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Simplify HeroSection to a single full-screen image using hero-photo-1 and remove all other hero UI/decoration.",
+      "acceptanceCriteria": [
+        "HeroSection no longer renders any text, buttons, icons, or the second photo.",
+        "The remaining image is displayed prominently (full-screen or best-fit) without showing a broken-image state."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Replace current hero layout with a minimal full-screen container that renders only one img sourced from /assets/generated/hero-photo-1.dim_900x1200.webp; remove headline/paragraph/CTA button, icons, decorative gradients/overlays, and the second image block."
+        },
+        {
+          "path": "frontend/public/assets/generated/hero-photo-1.dim_900x1200.webp",
+          "operation": "create",
+          "description": "Add the optimized/cropped hero image asset at this exact path so HeroSection can load it without a broken-image state."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Remove/hide the floating WhatsApp button so the homepage contains only the image.",
+      "acceptanceCriteria": [
+        "The FloatingWhatsAppButton is not visible and not rendered on the homepage."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Stop rendering FloatingWhatsAppButton globally (remove its import and JSX usage) so the root route only shows the LandingPage image."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Keep image-related accessibility text in English and generic (no identifying/name references).",
+      "acceptanceCriteria": [
+        "The image alt text is in English and is generic (does not include a real person’s name)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Update the remaining hero image alt text (and any aria labeling if present) to a generic English description that does not identify or name the person in the photo."
+        }
+      ]
+    }
+  ]
+}

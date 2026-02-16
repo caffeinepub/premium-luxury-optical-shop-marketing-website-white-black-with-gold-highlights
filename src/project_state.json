@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Website project: upload and set a Shah Rukh Khan photo as the only image on the first page/homepage.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Edit Images\n- Optimize/crop the uploaded photo for hero usage (Screenshot_2026-02-16-10-09-11-82_92460851df6f172a4592fca41cc2d2e6.jpg > hero-photo-1.dim_900x1200.webp)",
+  "existing_features": [
+    {
+      "id": "feature-update-the-homepage-landingpage-so-the-first-page-displays-only-the-uploaded-image-with-no-additional-sections-about-shapes-variety-brands-whychooseus-testimonials-visitstore-and-no-footer",
+      "title": "Update the homepage (LandingPage) so the first page displays ONLY the uploaded image, with no additional sections (About/Shapes/Variety/Brands/WhyChooseUs/Testimonials/VisitStore) and no footer.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-modify-the-current-hero-implementation-so-it-renders-only-one-full-screen-image-using-assets-generated-hero-photo-1-dim-900x1200-webp-and-remove-the-hero-headline-paragraph-cta-button-decorative-gradients-and-the-second-image-block",
+      "title": "Modify the current hero implementation so it renders only one full-screen image using /assets/generated/hero-photo-1.dim_900x1200.webp, and remove the hero headline/paragraph/CTA button, decorative gradients, and the second image block.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-hide-the-floating-whatsapp-button-so-the-first-page-contains-only-the-image",
+      "title": "Remove/hide the floating WhatsApp button so the first page contains only the image.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-all-user-facing-text-related-to-the-image-e-g-alt-text-aria-labels-remains-in-english-and-does-not-identify-or-name-the-person-in-the-uploaded-photo",
+      "title": "Ensure all user-facing text related to the image (e.g., alt text/aria labels) remains in English and does not identify or name the person in the uploaded photo.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Place the uploaded Shah Rukh Khan photo on the first page/homepage as the only image (replace current hero/primary image).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Homepage shows only the uploaded photo (no other sections)",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

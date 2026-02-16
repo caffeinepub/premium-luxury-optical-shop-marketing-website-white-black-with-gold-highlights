@@ -1,2 +1,3 @@
-# premium-luxury-optical-shop-marketing-website-white-black-with-gold-highlights
-Exported from Caffeine project: Homepage shows only the uploaded photo (no other sections)
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

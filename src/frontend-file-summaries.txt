@@ -1,0 +1,18 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders only the LandingPage with no additional global components.",
+  "frontend/src/config/siteConfig.ts": "Centralized configuration object containing shop contact details (address, phone, WhatsApp settings, working hours, and Google Maps embed URL) ready to be updated with actual shop information from the provided Google Maps link.",
+  "frontend/src/pages/LandingPage.tsx": "Single-page component that renders only the HeroSection with no other sections or footer.",
+  "frontend/src/components/sections/HeroSection.tsx": "Minimal full-screen hero section displaying a single portrait image with object-contain fit and generic English alt text.",
+  "frontend/src/components/sections/AboutSection.tsx": "About section with shop description and three highlight feature cards (Premium Quality, Latest Designs, Affordable Luxury) with icons and hover effects.",
+  "frontend/src/components/sections/ShapesSection.tsx": "Glasses Shapes section displaying ten frame shape cards (Round, Square, Rectangle, Aviator, Cat-Eye, Oval, Rimless, Full Rim, Half Rim, Oversized) with product images, names, and descriptions in a responsive grid with hover animations.",
+  "frontend/src/components/sections/VarietySection.tsx": "Variety of Glasses section displaying five premium category cards (Prescription, Sunglasses, Computer, Kids, Designer) with product images, icons, descriptions, and feature lists in a responsive grid with hover effects.",
+  "frontend/src/components/sections/BrandsSection.tsx": "Premium grid layout displaying seven brand names (Ray-Ban, Oakley, Gucci, Prada, Fastrack, Titan, Vogue Eyewear) with hover effects.",
+  "frontend/src/components/sections/WhyChooseUsSection.tsx": "Five selling points displayed as feature cards with icons (Eye Testing, Latest Frames, Friendly Service, Budget Range, Customer Satisfaction).",
+  "frontend/src/components/sections/TestimonialsSection.tsx": "Three customer testimonials with 5-star visual ratings, quotes, and customer details in premium card layout.",
+  "frontend/src/components/sections/VisitStoreSection.tsx": "Contact information section displaying address, phone, and hours from siteConfig with a \"Book Eye Test Now\" button that uses the centralized WhatsApp message configuration and an embedded Google Maps iframe.",
+  "frontend/src/components/FloatingWhatsAppButton.tsx": "Fixed floating WhatsApp button that opens wa.me link with configurable number and message from siteConfig.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright, current year, and caffeine.ai attribution with UTM tracking using hostname as app identifier.",
+  "frontend/src/index.css": "Global styles with Poppins font, white/black/gold OKLCH color system, glass-effect utilities, shine animations, fade-in keyframes, and reduced-motion support.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with Poppins font family, gold color tokens, custom animations (fade-in, shimmer), and 3xl shadow utility.",
+  "frontend/index.html": "HTML entry point with updated SEO meta tags (title and description) reflecting an optical shop with eye care services, ready to be customized with the actual shop name."
+}
